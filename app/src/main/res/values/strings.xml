@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PulseEQ</string>
+    <string name="tab_library">Lagu</string>
+    <string name="tab_player">Putar</string>
+    <string name="tab_eq">Equalizer</string>
+    <string name="search_hint">Cari judul, artis, atau folder...</string>
+    <string name="all_folders">Semua</string>
+    <string name="no_songs">Belum ada lagu ditemukan.
+Pastikan izin audio aktif lalu ketuk muat ulang.</string>
+    <string name="permission_needed">Izin akses audio dibutuhkan untuk menampilkan lagu lokal.</string>
+    <string name="grant_permission">Izinkan Akses Audio</string>
+    <string name="nothing_playing">Belum ada lagu diputar</string>
+    <string name="unknown_artist">Artis Tidak Dikenal</string>
+    <string name="eq_title">Equalizer &amp; Efek Suara</string>
+    <string name="eq_reset">Reset</string>
+    <string name="eq_preset_label">Preset Suara</string>
+    <string name="eq_bands_label">Frekuensi 5-Band</string>
+    <string name="eq_effects_label">Penguat Tambahan</string>
+    <string name="bass_boost">Bass Boost</string>
+    <string name="virtualizer">Virtualizer / 3D</string>
+    <string name="loudness">Preamp / Loudness</string>
+    <string name="eq_waiting">Equalizer akan aktif otomatis begitu lagu diputar.</string>
+    <string name="notif_channel_name">Pemutar Musik PulseEQ</string>
+    <string name="notif_channel_desc">Kontrol pemutaran musik di latar belakang</string>
+    <string name="prev">Sebelumnya</string>
+    <string name="play">Putar</string>
+    <string name="pause">Jeda</string>
+    <string name="next">Berikutnya</string>
+    <string name="close">Tutup</string>
+</resources>
